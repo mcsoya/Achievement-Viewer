@@ -61,7 +61,6 @@
   <div>
     <h4>전체화면 및 데이터베이스</h4>
     <p><img width="1868" height="1124" alt="image (2)" src="https://github.com/user-attachments/assets/67b644bc-81e0-4c1b-9fd5-51bc9d8ecf99" /></p>
-    <p><img width="859" height="325" alt="image (3)" src="https://github.com/user-attachments/assets/278a5990-7a89-41d0-aec4-2f576967149a" />
 </p>
   </div>
 </div>
@@ -91,6 +90,7 @@
     <li>
       <p>복합키 사용 방식의 개선이 필요</p>
       <ul><li>데이터가 많아지거나, 테이블 구조의 변화가 필요할 때 대처가 어려울 수 있어 변경이 필요</li></ul>
+      <p><img width="859" height="325" alt="image (3)" src="https://github.com/user-attachments/assets/278a5990-7a89-41d0-aec4-2f576967149a" />
     </li>
   </ul>
 </div>
