@@ -1,7 +1,8 @@
 # 업적 뷰어 사이트
-<img width="244" height="38" alt="스크린샷 2026-04-10 121556" src="https://github.com/user-attachments/assets/d99ec5f8-2a9b-4667-80de-9342d81ba7d3" />
+<img width="250" height="140" alt="스크린샷 2026-04-10 121556" src="https://github.com/user-attachments/assets/08dbdf66-e108-4f51-874c-275dd17c347f" />
 
 <br>
+
 
 <div>
   <h3>📜 배경</h3>  
@@ -37,7 +38,7 @@
 
   <div>
     <h4>카테고리 분류</h4>
-    <p><img width="738" height="279" alt="업적 사이트 사진1" src="https://github.com/user-attachments/assets/60e0b3e9-b125-4438-be13-d839e5b05c04" /></p>    
+    <p><img width="267" height="341" alt="image (4)" src="https://github.com/user-attachments/assets/6b26f4cc-814c-404f-be4e-9fbcc2345948" /></p>    
     <ul>
       <li>큰 카테고리와 작은 카테고리로 구분하여 업적들이 분류된다.</li>
       <li>업적 이름에 검색하고자 하는 이름이 포함되는 경우를 찾을 수 있다.</li>
@@ -48,7 +49,7 @@
 
   <div>
     <h4>업적 정보 출력</h4>
-    <p><img width="1578" height="524" alt="image (1)" src="https://github.com/user-attachments/assets/a399dfd1-db96-45ad-8d7e-0ca171e6edcd" /></p>
+    <p><img width="1578" height="524" alt="image (1)" src="https://github.com/user-attachments/assets/9bcaa801-d231-4d3c-bd85-0cc7165f249b" /></p>
     <ul>
       <li>현재 선택된 카테고리에 해당하는 업적들을 확인하고 체크 리스트를 사용할 수 있다.</li>
       <li>완료한 업적 혹은 숨겨진 업적을 필터링을 통해 확인할 수 있다.</li>
@@ -59,8 +60,9 @@
 
   <div>
     <h4>전체화면 및 데이터베이스</h4>
-    <p><img width="1868" height="1124" alt="image (2)" src="https://github.com/user-attachments/assets/446ff54e-17b4-4f20-bdca-58161be68c32" /></p>
-    <p><img width="859" height="325" alt="image (3)" src="https://github.com/user-attachments/assets/afa85ab5-a693-40ae-89fb-1ad8f7911e21" /></p>
+    <p><img width="1868" height="1124" alt="image (2)" src="https://github.com/user-attachments/assets/67b644bc-81e0-4c1b-9fd5-51bc9d8ecf99" /></p>
+    <p><img width="859" height="325" alt="image (3)" src="https://github.com/user-attachments/assets/278a5990-7a89-41d0-aec4-2f576967149a" />
+</p>
   </div>
 </div>
 
